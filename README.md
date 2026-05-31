@@ -49,7 +49,7 @@ SmartFileOrganizer/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/GowthamiAkula/smart-file-organizer.git
 cd SmartFileOrganizer
 ```
 
