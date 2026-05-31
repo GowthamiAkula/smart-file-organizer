@@ -1,0 +1,26 @@
+{
+  "watchDirectory": "./watch",
+  "outputDirectory": "./organized",
+  "rules": [
+    {
+      "type": "pattern",
+      "value": "invoice-*",
+      "destination": "invoices"
+    },
+    {
+      "type": "extension",
+      "value": ".pdf",
+      "destination": "documents/pdfs"
+    },
+    {
+      "type": "extension",
+      "value": ".jpg",
+      "destination": "images"
+    },
+    {
+      "type": "extension",
+      "value": ".log",
+      "destination": "logs"
+    }
+  ]
+}
